@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tmux fleet viewer</title>
+  <meta name="theme-color" content="#0f1115">
+  <meta name="color-scheme" content="dark">
+  <meta name="application-name" content="tmux fleet">
+  <meta name="apple-mobile-web-app-title" content="tmux fleet">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="manifest" href="/manifest.webmanifest?v=2">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/icons/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/collapse.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <h1>tmux fleet</h1>
+    <nav class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-live" aria-selected="true" aria-controls="fleet">Live</button>
+      <button type="button" role="tab" id="tab-finished" aria-selected="false" aria-controls="finished">Finished <span class="count" id="finished-count">0</span></button>
+      <button type="button" role="tab" id="tab-usage" aria-selected="false" aria-controls="usage">Usage</button>
+      <button type="button" role="tab" id="tab-ports" aria-selected="false" aria-controls="ports">Ports <span class="count" id="ports-count" hidden>0</span></button>
+    </nav>
+    <button type="button" class="filter" id="needs-you" aria-pressed="false">Needs you <span class="count" id="needs-count">0</span></button>
+    <button type="button" class="usage-chip" id="usage-chip" title="Claude usage in the current 5 hour window (estimate)" hidden></button>
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <div class="fresh" id="fresh"></div>
+  </header>
+  <main id="fleet" role="tabpanel" aria-labelledby="tab-live">
+    <section class="grid skeleton" aria-busy="true">
+      <div class="tile sk"></div><div class="tile sk"></div><div class="tile sk"></div><div class="tile sk"></div>
+    </section>
+  </main>
+  <main id="finished" role="tabpanel" aria-labelledby="tab-finished" hidden>
+    <div class="finished-bar">
+      <p class="hint">Sessions that are still open and whose runs.md row says done, merged or cleaned, or whose branch is merged. This tab is a view only: close a session yourself in tmux when you are ready.</p>
+    </div>
+    <div id="finished-list"></div>
+  </main>
+
+  <main id="usage" role="tabpanel" aria-labelledby="tab-usage" hidden>
+    <div id="usage-body">
+      <section class="u-cards" aria-busy="true">
+        <div class="u-card sk-block"></div><div class="u-card sk-block"></div><div class="u-card sk-block"></div>
+      </section>
+      <div class="u-section sk-block tall"></div>
+    </div>
+  </main>
+
+  <main id="ports" role="tabpanel" aria-labelledby="tab-ports" hidden>
+    <div id="ports-body">
+      <div class="p-head sk-block short"></div>
+      <section class="p-group" aria-busy="true">
+        <div class="p-row sk-row"></div><div class="p-row sk-row"></div><div class="p-row sk-row"></div>
+      </section>
+      <section class="p-group" aria-busy="true">
+        <div class="p-row sk-row"></div><div class="p-row sk-row"></div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <header class="detail-head">
+      <h2 id="detail-title"></h2>
+      <span class="badge" id="detail-badge"></span>
+      <button type="button" class="close" id="detail-close" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+      </button>
+    </header>
+    <dl class="meta" id="detail-meta"></dl>
+    <pre class="screen big" id="detail-screen"></pre>
+    <div class="term" id="detail-term" hidden></div>
+  </dialog>
+
+</body>
+</html>

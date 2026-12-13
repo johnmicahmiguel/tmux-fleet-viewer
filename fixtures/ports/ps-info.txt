@@ -1,0 +1,7 @@
+  100 10-13:23:36 /usr/libexec/rapportd
+  200    01:02:03 node /Users/dev/code/shop-wt/feat-cart/node_modules/.bin/tsx watch src/main.ts --api-key=sk-123456 --port 3000
+  300       45:10 next-server (v16.4.6) 
+  400       00:07 /usr/bin/python3 -m http.server 8000
+  500  2-00:00:00 postgres -D /Users/dev/code/blog/db/data PGPASSWORD=hunter2
+  700       00:59 devserver --listen 192.168.1.20:9000
+  250 3-00:00:00 /usr/local/bin/caddy run --config /etc/caddy/Caddyfile

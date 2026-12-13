@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "acme-api",
+    "name": "Acme API",
+    "path": "/Users/alex/code/acme-api",
+    "repo": "https://github.com/example/acme-api"
+  },
+  {
+    "slug": "demo-web",
+    "name": "Demo web app",
+    "path": "/Users/alex/code/demo-web",
+    "repo": "https://github.com/example/demo-web",
+    "extra_repos": [
+      { "label": "docs site", "path": "/Users/alex/code/demo-docs", "repo": "https://github.com/example/demo-docs" }
+    ]
+  },
+  {
+    "slug": "blog",
+    "name": "Blog",
+    "path": "/Users/alex/code/blog",
+    "repo": null
+  }
+]

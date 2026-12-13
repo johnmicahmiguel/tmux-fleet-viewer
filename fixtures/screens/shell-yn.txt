@@ -1,0 +1,4 @@
+$ ./deploy.sh
+Building...
+Done.
+Overwrite existing release? (y/n) 

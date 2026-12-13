@@ -1,0 +1,30 @@
+{
+  "name": "tmux-fleet-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Watch your Claude Code fleet in tmux without touching it: a strictly read-only local dashboard of every tmux session, with live screens and a needs-you, working or idle status.",
+  "license": "MIT",
+  "author": "John Micah Miguel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnmicahmiguel/tmux-fleet-viewer.git"
+  },
+  "homepage": "https://github.com/johnmicahmiguel/tmux-fleet-viewer#readme",
+  "bugs": {
+    "url": "https://github.com/johnmicahmiguel/tmux-fleet-viewer/issues"
+  },
+  "keywords": ["tmux", "claude-code", "dashboard", "read-only", "macos"],
+  "os": ["darwin"],
+  "engines": {
+    "bun": ">=1.3.0"
+  },
+  "scripts": {
+    "start": "bun src/server.ts",
+    "setup": "bun scripts/setup.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@xterm/xterm": "6.0.0"
+  }
+}

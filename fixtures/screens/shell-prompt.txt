@@ -1,0 +1,4 @@
+Last login: Mon Dec  8 10:00:00 on ttys000
+dev@laptop project % ls
+README.md src
+dev@laptop project % 

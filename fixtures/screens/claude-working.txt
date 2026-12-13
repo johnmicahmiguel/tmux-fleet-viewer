@@ -1,0 +1,10 @@
+⏺ Probes are done. Now I look at real pane text.
+  Bash(tmux capture-pane -p -t %0)
+  ⎿  Running…
+
+✽ Ruminating… (37s · ↓ 3.2k tokens)
+
+────────────────────────────────────────────────────────────────────────────────
+❯ 
+────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt

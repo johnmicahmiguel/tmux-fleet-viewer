@@ -1,0 +1,11 @@
+  Decisions you must make
+  1. How the new book format maps to the database.
+  2. Which image model makes covers.
+  The report also asks you to confirm two settings. Do you want to see them?
+
+✻ Worked for 6m 6s · done 11:22 AM
+
+────────────────────────────────────────────────────────────────────────────────
+❯ fix the Draft this chapter bug
+────────────────────────────────────────────────────────────────────────────────
+  ⏵⏵ bypass permissions on (shift+tab to cycle)

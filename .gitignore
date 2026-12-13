@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+
+# test artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+*.trace.zip
+trace.zip
+screenshots/
+videos/
+*.png
+*.jpg
+*.jpeg
+*.webm
+*.mp4
+*.gif
+# README screenshots, made with fake data only (bun scripts/demo-server.ts)
+!docs/images/*.png
+
+# logs and local state
+*.log
+.DS_Store
+.playwright-mcp/
+
+# screenshots and other local test artifacts
+shots/
+
+# menu bar app build output
+build/
+*.app/
+
+# remote access key and other local state, if a state folder is pointed into the repo
+remote-key
+allowed-hosts
+cloudflared.log
+cloudflared.pid
